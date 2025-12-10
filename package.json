@@ -1,0 +1,37 @@
+{
+  "name": "dbwd-protocol",
+  "version": "1.0.0",
+  "description": "Decentralized Bot Workflow Designer - x402 & EIP-8004 Protocol on Avalanche",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js",
+    "deploy:fuji": "hardhat run scripts/avalanche-deploy.js --network fuji",
+    "deploy:avalanche": "hardhat run scripts/avalanche-deploy.js --network avalanche",
+    "dev": "cd frontend && npm run dev",
+    "backend": "cd backend && npm start",
+    "agent": "cd agent && python main.py"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.8.0"
+  },
+  "keywords": [
+    "avalanche",
+    "blockchain",
+    "ai",
+    "x402",
+    "eip-8004",
+    "zk-proofs",
+    "defi"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/dbwd-protocol"
+  }
+}
